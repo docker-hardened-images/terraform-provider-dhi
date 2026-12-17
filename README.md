@@ -285,7 +285,13 @@ Import it by its id, then run `terraform plan`. A customization with several tar
 
 ## 📄 License
 
-See [LICENSE](LICENSE) for details. 
+Docker's provider code and distributed binaries are licensed under the [Apache License, Version 2.0](LICENSE).
+
+Third-party open-source libraries compiled into the provider binaries remain subject to their respective licenses and copyright notices. Full license texts, copyright attributions, upstream notices, and exact upstream source links (including MPL-2.0 components) are packaged in `THIRD_PARTY_NOTICES.md` inside each release ZIP archive.
+
+### Service Terms
+
+The Apache License 2.0 applies only to the Terraform provider code and binaries and does not grant rights to Docker services. Accessing Docker Hub, Docker Scout, and Docker Hardened Images (including mirroring and customization) requires the applicable Docker subscription, entitlements, and credentials, and is governed by your applicable Docker agreement and terms of service rather than the provider license.
 
 ## 📬 Contact
 
